@@ -1,0 +1,63 @@
+{
+    "name": "callismart/i18n",
+    "description": "Gettext-compatible translations for PHP apps without WordPress or the gettext extension: PO, MO and compiled PHP catalogs, plural rules, locale fallback and negotiation, plus tools to extract strings, merge and compile catalogs.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "i18n",
+        "l10n",
+        "translation",
+        "gettext",
+        "po",
+        "mo",
+        "pot",
+        "locale"
+    ],
+    "homepage": "https://github.com/CallismartLtd/i18n",
+    "authors": [
+        {
+            "name": "Callistus Nwachukwu",
+            "email": "admin@callismart.com.ng"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/CallismartLtd/i18n/issues",
+        "source": "https://github.com/CallismartLtd/i18n"
+    },
+    "require": {
+        "php": ">=8.1",
+        "ext-ctype": "*"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.64",
+        "phpunit/phpunit": "^10.5 || ^11 || ^12"
+    },
+    "suggest": {
+        "ext-intl": "Shows each language's name in its own language for every locale, not only the built-in list.",
+        "ext-mbstring": "Capitalizes language names from ext-intl correctly.",
+        "ext-tokenizer": "Required by StringExtractor to read PHP sources (enabled in most PHP builds)."
+    },
+    "autoload": {
+        "psr-4": {
+            "Callismart\\I18n\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Callismart\\I18n\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "cs:check": "php-cs-fixer fix --dry-run --diff",
+        "cs:fix": "php-cs-fixer fix"
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "1.0.x-dev"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
